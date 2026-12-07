@@ -1,4 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Milkshake Studio: new releases</title><description>New versions of Milkshake Studio apps and games.</description><link>https://milkshakesr.com/</link><language>en-au</language><item><title>Midnight Opal 2.5.1</title><link>https://milkshakesr.com/projects/midnight-opal/?v=2.5.1#whats-new</link><guid isPermaLink="true">https://milkshakesr.com/projects/midnight-opal/?v=2.5.1#whats-new</guid><description>The outback at midnight: a play-money pokie of glowing opals and moonlit free games.</description><pubDate>Sun, 06 Dec 2026 23:46:58 GMT</pubDate><content:encoded>&lt;p&gt;A spin finished when the game reopens is now recorded; Midnight Core 0.10.1&lt;/p&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Milkshake Studio: new releases</title><description>New versions of Milkshake Studio apps and games.</description><link>https://milkshakesr.com/</link><language>en-au</language><item><title>Midnight Roulette 1.5.2</title><link>https://milkshakesr.com/projects/midnight-roulette/?v=1.5.2#whats-new</link><guid isPermaLink="true">https://milkshakesr.com/projects/midnight-roulette/?v=1.5.2#whats-new</guid><description>A single-zero European roulette game for Mac and Windows. Play money only.</description><pubDate>Mon, 07 Dec 2026 10:00:24 GMT</pubDate><content:encoded>&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Fixes: less memory used over long sessions, and test runs can never touch your shared Casino chips&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Fixed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;The start screen no longer leaves an unused shade in memory each time it opens.&lt;/li&gt;
+&lt;li&gt;Rules &amp;amp; Payouts and the tutorial diagrams no longer leave a little hidden text in memory each time a plain table is shown (Midnight Core 0.10.3).&lt;/li&gt;
+&lt;/ul&gt;
+</content:encoded><category>Casino Collection</category></item><item><title>Midnight Opal 2.5.1</title><link>https://milkshakesr.com/projects/midnight-opal/?v=2.5.1#whats-new</link><guid isPermaLink="true">https://milkshakesr.com/projects/midnight-opal/?v=2.5.1#whats-new</guid><description>The outback at midnight: a play-money pokie of glowing opals and moonlit free games.</description><pubDate>Sun, 06 Dec 2026 23:46:58 GMT</pubDate><content:encoded>&lt;p&gt;A spin finished when the game reopens is now recorded; Midnight Core 0.10.1&lt;/p&gt;
 &lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;A spin finished when the game reopens is now recorded; Midnight Core 0.10.1&lt;/li&gt;
@@ -740,10 +749,4 @@
 &lt;li&gt;&lt;strong&gt;Works with Atlas&lt;/strong&gt;: Atlas can start and stop the focus timer, count the cards due, find your next deadline and open or search your notes, through lectern:// links and a small summary Lectern keeps on this Mac (~/Library/Application Support/Lectern/status.json: counts, titles and dates, no page text). Settings → General → &amp;quot;Share a summary with other apps&amp;quot; turns it off and removes the file.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;Install:&lt;/strong&gt; download Lectern.dmg, drag Lectern to Applications, then right-click it and choose Open the first time (the app isn&amp;#39;t notarized).&lt;/p&gt;
-</content:encoded><category>Study</category></item><item><title>Resonance 1.1.0</title><link>https://milkshakesr.com/projects/resonance/?v=1.1.0#whats-new</link><guid isPermaLink="true">https://milkshakesr.com/projects/resonance/?v=1.1.0#whats-new</guid><description>A music visualiser for your Mac that reacts to whatever is playing.</description><pubDate>Wed, 02 Dec 2026 10:46:33 GMT</pubDate><content:encoded>&lt;p&gt;Works with Atlas: start, stop or restyle the visualiser by asking Atlas.&lt;/p&gt;
-&lt;h3&gt;Added&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Works with Atlas&lt;/strong&gt;: ask Atlas &amp;quot;start the visualiser&amp;quot;. Resonance now opens resonance:// links (visualiser/start, visualiser/stop, style?name=…), always showing the photosensitivity warning first if you haven&amp;#39;t accepted it, and keeps whether it&amp;#39;s showing and its style in ~/Library/Application Support/Resonance/status.json. Settings → General → &amp;quot;Share the visualiser&amp;#39;s state with other apps&amp;quot; turns it off and removes the file.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Install:&lt;/strong&gt; download Resonance.dmg, drag Resonance to Applications, then right-click it and choose Open the first time (the app isn&amp;#39;t notarized).&lt;/p&gt;
-</content:encoded><category>Creative</category></item></channel></rss>
+</content:encoded><category>Study</category></item></channel></rss>
