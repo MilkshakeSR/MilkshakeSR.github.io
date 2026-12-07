@@ -1,4 +1,22 @@
-<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Milkshake Studio: new releases</title><description>New versions of Milkshake Studio apps and games.</description><link>https://milkshakesr.com/</link><language>en-au</language><item><title>Midnight Casino 1.0.1</title><link>https://milkshakesr.com/projects/midnight-casino/?v=1.0.1#whats-new</link><guid isPermaLink="true">https://milkshakesr.com/projects/midnight-casino/?v=1.0.1#whats-new</guid><description>All five Midnight games under one roof, with one balance, for Mac and Windows. Play money only.</description><pubDate>Mon, 07 Dec 2026 10:25:43 GMT</pubDate><content:encoded>&lt;h3&gt;Changed&lt;/h3&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Milkshake Studio: new releases</title><description>New versions of Milkshake Studio apps and games.</description><link>https://milkshakesr.com/</link><language>en-au</language><item><title>Lectern 1.23.0</title><link>https://milkshakesr.com/projects/lectern/?v=1.23.0#whats-new</link><guid isPermaLink="true">https://milkshakesr.com/projects/lectern/?v=1.23.0#whats-new</guid><description>Subjects, lecture notes, flashcards, quizzes and a planner in one Mac app.</description><pubDate>Mon, 07 Dec 2026 14:30:47 GMT</pubDate><content:encoded>&lt;p&gt;Smarter spaced repetition: personal FSRS, exam-date scheduling, leech fixing, load balancing and review forecast&lt;/p&gt;
+&lt;h3&gt;Added&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Scheduling fitted to you&lt;/strong&gt;: Settings → Flashcards → Fit to My Reviews… learns your own FSRS parameters from your review history (about 1,000 reviews needed; units with that many get their own). Before anything changes you see the reviews a day, the busiest day and the average chance of remembering, now and fitted. Return to Defaults undoes it at any time.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ready on exam day&lt;/strong&gt;: for each unit with an exam, Lectern aims for the recall you choose on exam day (90% unless you change it on the unit&amp;#39;s page, or turn it off). Cards that won&amp;#39;t come up before the exam and would slip below the target are added to your reviews a few a day (never more than your limit, 40 by default), and Today&amp;#39;s Reviews shows &amp;quot;on track&amp;quot; or &amp;quot;behind&amp;quot; with the extra reviews needed.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cards you keep forgetting&lt;/strong&gt;: cards forgotten 4 or more times (you can change the number) are listed with their history, and Lectern suggests a clearer wording, a split into smaller cards, a fill-in-the-blank version or a memory aid. Nothing changes until you choose &amp;quot;Use This&amp;quot;; the card keeps its links to its page and slides, and its history.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Next 30 days&lt;/strong&gt;: Flashcard Stats shows the reviews coming up per unit, with a &amp;quot;what if I add new cards a day?&amp;quot; slider.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Review order&lt;/strong&gt;: mixed (units and decks take turns), one unit at a time (soonest exam first) or most overdue first, per session (the ⤨ menu beside Start Reviews) and as a default.&lt;/li&gt;
+&lt;li&gt;Tutorial: five new flashcard steps.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3&gt;Changed&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;A card&amp;#39;s other side (reversed cards, other cloze gaps, other masks) now waits until another day once one side was studied, so you don&amp;#39;t see the answer to one side just before the other.&lt;/li&gt;
+&lt;li&gt;Reviews are spread over nearby days so no day is much busier than the others (on by default; Settings → Flashcards).&lt;/li&gt;
+&lt;li&gt;Lectern Mobile schedules exactly like the Mac (your fitted parameters, spreading, exam catch-up and review order).&lt;/li&gt;
+&lt;li&gt;Counting the cards due is faster on a big library (new cards studied today are counted without going through every past review).&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Install:&lt;/strong&gt; download Lectern.dmg, drag Lectern to Applications, then right-click it and choose Open the first time (the app isn&amp;#39;t notarized).&lt;/p&gt;
+</content:encoded><category>Study</category></item><item><title>Midnight Casino 1.0.1</title><link>https://milkshakesr.com/projects/midnight-casino/?v=1.0.1#whats-new</link><guid isPermaLink="true">https://milkshakesr.com/projects/midnight-casino/?v=1.0.1#whats-new</guid><description>All five Midnight games under one roof, with one balance, for Mac and Windows. Play money only.</description><pubDate>Mon, 07 Dec 2026 10:25:43 GMT</pubDate><content:encoded>&lt;h3&gt;Changed&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;Fixes: less memory used over long sessions, and test runs can never touch your shared chips&lt;/li&gt;
 &lt;/ul&gt;
@@ -711,15 +729,4 @@
 &lt;ul&gt;
 &lt;li&gt;A save with an incomplete table-limits entry could stop the game from loading its settings.&lt;/li&gt;
 &lt;/ul&gt;
-</content:encoded><category>Casino Collection</category></item><item><title>Atlas 2.2.2</title><link>https://milkshakesr.com/projects/atlas/?v=2.2.2#whats-new</link><guid isPermaLink="true">https://milkshakesr.com/projects/atlas/?v=2.2.2#whats-new</guid><description>Chat or talk with Claude or a free local model, in the same conversation.</description><pubDate>Thu, 03 Dec 2026 00:09:46 GMT</pubDate><content:encoded>&lt;p&gt;Fixes: the @ menu opens above the message box, drafts and queued messages work again, and dictation copes with typing and sending&lt;/p&gt;
-&lt;h3&gt;Fixed&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Typing &amp;quot;@&amp;quot; or &amp;quot;/&amp;quot; in the message box opened the suggestions below the box, off the bottom of the window. The menu now opens above the box.&lt;/li&gt;
-&lt;li&gt;Drafts are kept again when you switch chats or quit, messages you queue while a reply is coming are sent when it finishes, ⌘⇧D starts dictation in the chat, and &amp;quot;Clean up dictation&amp;quot; works. In 2.2.0 these were left out of the released app by mistake.&lt;/li&gt;
-&lt;li&gt;Typing in the message box while dictating no longer gets overwritten: typing stops dictation and keeps everything in the box.&lt;/li&gt;
-&lt;li&gt;Sending while dictating includes the last words you said, and they no longer reappear in the box afterwards.&lt;/li&gt;
-&lt;li&gt;A chat open in its own window is no longer marked unread (or notified) when a reply arrives while you&amp;#39;re reading it.&lt;/li&gt;
-&lt;li&gt;Atlas&amp;#39;s tests no longer write into Atlas&amp;#39;s log file.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Install:&lt;/strong&gt; download Atlas.dmg, drag Atlas to Applications, then right-click it and choose Open the first time (the app isn&amp;#39;t notarized).&lt;/p&gt;
-</content:encoded><category>Productivity</category></item></channel></rss>
+</content:encoded><category>Casino Collection</category></item></channel></rss>
